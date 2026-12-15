@@ -23,7 +23,7 @@ export const GAMES = [
       ro: 'Scrie o funcție, trage-o peste câmpul de luptă și lovește inamicul.',
     },
     url: 'https://sahistuu17-sketch.github.io/graphfire/',
-    status: 'soon', // change to 'live' after you publish Graphfire
+    status: 'live',
     hue: 190,
     preview: 'graph',
   },
